@@ -170,10 +170,10 @@ const days = {
   },
   18: {
     type: "link",
-    title: "Woohoo",
-    text: "Whoohoo indeed is soo niceee... I love thattt, but yeah thiss tiktokk I love itt cuz yeesss I can show you off to everyonnee like mmhhmm thats ma giirrlll thats myyy princess MYYY queennnn... Love you baby <3",
-    link: "https://vm.tiktok.com/ZN8Ho47X7/",
-    linkLabel: "Watch it",
+    title: "One Of Your Favorite Piano Songs",
+    text: "Okay sooo from ur playlist I listened to most of the piano songs and I'd say this one is one of your favorites. From Charles at least it is. Love you baby <3",
+    link: "https://open.spotify.com/track/5p1gnBx93R5lmiwzE5HvVj?si=bzqBc2bfTcO4H8iEi30mkA&utm_source=copy-link",
+    linkLabel: "Listen to it!",
   },
   19: {
     type: "photo",
