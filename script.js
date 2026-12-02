@@ -136,9 +136,9 @@ const days = {
   },
   13: {
     type: "link",
-    title: "A Song I Know You Love",
-    text: "I will learn to play this song on the piano one day baby, I promise you <3",
-    link: "https://open.spotify.com/track/18OvVTXtC3lx1Iym9E0RyT?si=1be94f6307aa44a0",
+    title: "A Song That Makes Me Think Of You",
+    text: "One verryyy good yearning song, yeah just lovely, heard it a few times and yeah just think of you, how much I truly yearn for you <3",
+    link: "https://open.spotify.com/track/2bcvooA6HEmVUneEGJnNZD?si=gx6_ehjaR_qVsbkgjTPChA&utm_source=copy-link",
     linkLabel: "Listen to it!",
   },
   14: {
