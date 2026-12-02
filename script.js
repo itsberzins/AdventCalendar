@@ -14,7 +14,7 @@ const CONFIG = {
 
   // false = doors unlock one day at a time in December.
   // true  = every door is open immediately (use this for testing).
-  unlockAll: false,
+  unlockAll: true,
 
   // Shows a small "Reset calendar" button in the footer.
   showReset: false,
