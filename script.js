@@ -99,6 +99,7 @@ const days = {
       "How you always check up on me",
       "The face and lil you make when you eat smth you like",
       "How much you care about the little things, for example if my mood switches just a little bit",
+      "How you can sometimes be posessive. Like yes baby I'm yours show me that and show that to everrryyooonnneee",
       "The fact that you love different modes of transports so much, it's so cool, when u tell me all about them what u know I just love to listen",
     ],
   },
