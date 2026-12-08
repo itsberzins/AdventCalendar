@@ -127,7 +127,7 @@ const days = {
     title: "A Little Favour",
     text: "No expiry date. Use it whenever you need me.",
     voucherTitle: "One favour, no questions asked",
-    voucherDetails: "Breakfast in bed, a little snack, or a quiet hour where I handle everything.",
+    voucherDetails: "Carry you, carr your bag, a little snack, or a quiet hour where I handle everything.",
     voucherCode: "ONE-FAVOUR",
   },
   12: {
