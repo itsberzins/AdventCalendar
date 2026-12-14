@@ -166,8 +166,8 @@ const days = {
   },
   17: {
     type: "text",
-    title: "The Thing I Appreciate Most",
-    text: "One thing I really appreciate but don't thank you enough is how caring you really are. Of course you might have your evil moments or bad days but even through all of that you always check up on me. You always show me that I matter and that you care! Love you baby <3",
+    title: "One Thing I Really Appreciate",
+    text: "One thing I really appreciate but don't thank you enough is how caring you really are. Of course you might have your evil moments or bad days but even through all of that you always check up on me. You always show me that I matter and that you care! You always find a way to make me feel seen. I love you so much baby <3",
   },
   18: {
     type: "link",
